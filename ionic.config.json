@@ -1,0 +1,7 @@
+{
+  "name": "Turistea",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
